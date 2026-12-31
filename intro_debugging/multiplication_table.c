@@ -1,8 +1,4 @@
 #include <stdio.h>
-/**
-* print_table - prints a multiplication table of a given size
-* @size: dimensions of the table
-/*
 void print_table(int size)
 {
 	int row, col;
@@ -21,5 +17,5 @@ void print_table(int size)
 int main(void)
 {
 	print_table(4);
-	return 0;
+	return (0);
 }
